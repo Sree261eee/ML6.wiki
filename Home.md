@@ -39,7 +39,7 @@ Solution: In this task we have plotted compressed image of input data and below 
 
 
 
-Here I have attached video link: 
+Here I have attached video link: https://youtu.be/lwfYx7TFVuw
 
 
 Thank you !!
